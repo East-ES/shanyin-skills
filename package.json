@@ -1,0 +1,15 @@
+{
+  "name":"shanyin-skills",
+  "version":"1.0.0",
+  "description":"Offline Chinese calendar, BaZi, zodiac and I Ching tools for agents and people.",
+  "license":"MIT",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=20"},
+  "scripts":{
+    "build":"node tools/build.mjs",
+    "test":"node --test test/*.test.mjs",
+    "check":"npm run build && npm test && git diff --exit-code -- skills"
+  },
+  "devDependencies":{"lunar-javascript":"1.7.9"}
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shanyin · BaZi Four Pillars"
+  short_description: "Calculate Four Pillars with precise solar boundaries"
+  default_prompt: "Use $shanyin-bazi to help me with BaZi Four Pillars."

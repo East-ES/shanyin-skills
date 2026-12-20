@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shanyin · Five Elements"
+  short_description: "Count the elements in a dated chart"
+  default_prompt: "Use $shanyin-wuxing to help me with Five Elements."

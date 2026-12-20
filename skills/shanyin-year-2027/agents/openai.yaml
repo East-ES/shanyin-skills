@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shanyin · Year of the Goat"
+  short_description: "Make a private 2027 reflection card"
+  default_prompt: "Use $shanyin-year-2027 to help me with Year of the Goat."

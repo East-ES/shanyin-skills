@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shanyin · Zodiac Pairs"
+  short_description: "Compare two animal signs as folklore"
+  default_prompt: "Use $shanyin-compatibility to help me with Zodiac Pairs."

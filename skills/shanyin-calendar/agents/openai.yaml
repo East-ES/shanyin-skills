@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shanyin · Chinese Calendar"
+  short_description: "Convert dates and check solar terms"
+  default_prompt: "Use $shanyin-calendar to help me with Chinese Calendar."

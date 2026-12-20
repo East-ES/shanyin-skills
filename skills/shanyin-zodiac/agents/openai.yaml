@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shanyin · Chinese Zodiac"
+  short_description: "Check the animal year at Lunar New Year"
+  default_prompt: "Use $shanyin-zodiac to help me with Chinese Zodiac."

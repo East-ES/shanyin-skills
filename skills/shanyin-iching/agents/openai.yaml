@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shanyin · I Ching"
+  short_description: "Read six lines in King Wen sequence"
+  default_prompt: "Use $shanyin-iching to help me with I Ching."
