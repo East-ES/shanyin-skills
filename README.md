@@ -1,8 +1,22 @@
 # Shanyin Skills · 山隐观
 
-Seven standalone Agent Skills for the Chinese calendar, BaZi and I Ching. Each includes a small Node.js command that returns JSON. No account, API key or network connection is required to run the calculations.
+Seven standalone calculator skills for the Chinese calendar, BaZi and I Ching. Each includes a small Node.js command that returns JSON. No account, API key or network connection is required to run the calculations.
 
 [中文说明](README.zh-CN.md) · [Try BaZi in your browser](https://x-taoism.com/en/tools/bazi) · [Download individual skills](https://github.com/East-ES/shanyin-skills/releases/latest)
+
+## Check an AI reading against its evidence
+
+A reading says that someone will return in three months because they kept your number. Keeping a contact is observable. Neither intent nor a deadline follows from that observation. Try describing a different outcome that fits the same facts.
+
+[**Review an AI reading in Chinese**](https://x-taoism.com/tools/review?utm_source=github) · [Try a calendar case](https://x-taoism.com/tools/zodiacboundary?utm_source=github) · [Subscribe to public cases](https://x-taoism.com/review.xml)
+
+We operate the linked site. Its optional deep mode sends a processed excerpt and chart to Alibaba Cloud for analysis. Remove personal details first. Further paid consultations are optional.
+
+For a standalone checklist, install [shanyin-review](skills/shanyin-review/SKILL.md). It adds no web calls. Your assistant's own privacy settings still apply.
+
+~~~sh
+npx skills add East-ES/shanyin-skills --skill shanyin-review
+~~~
 
 ## One birthday, two year boundaries
 

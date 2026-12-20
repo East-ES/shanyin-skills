@@ -1,6 +1,28 @@
-# 山隐观 · 七个离线民俗工具
+# 山隐观 · AI 解读复核与七个离线民俗工具
 
 [English](README.md) · [网页版工具](https://x-taoism.com/) · [分项下载](https://github.com/East-ES/shanyin-skills/releases/latest)
+
+## AI 说「他没删好友，三个月内一定会复合」，哪一步缺了依据？
+
+没删好友可以核实。是否愿意恢复关系，要听当事人的表达。原文还需要解释，三个月这个期限从何而来。试着找一个同样没删好友、却无意复合的反例，就能看出这句话的局限。
+
+**[粘贴一段回答，免费复核](https://x-taoism.com/tools/review?utm_source=github)** · [练习题与解析](https://x-taoism.com/tools/reunion?utm_source=github) · [订阅公开案例 RSS](https://x-taoism.com/review.xml)
+
+网页由本项目运营，提供基础核对与自选百炼深度复核。使用前请删除个人资料。深度复核会将处理过的内容和参考盘交给百炼，后续 AI 咨询可选付费。浏览公开案例无需提交任何材料。
+
+希望自己核对，可以安装独立的 [shanyin-review](skills/shanyin-review/SKILL.md)。它是一份给助手使用的检查清单，无需调用本站。请留意你所用助手的数据处理方式。
+
+~~~sh
+npx skills add East-ES/shanyin-skills --skill shanyin-review
+~~~
+
+| 公开练习 | 先想一个问题 |
+| --- | --- |
+| [年柱丁未，生肖却是马](https://x-taoism.com/tools/zodiacboundary?utm_source=github) | 两个栏目在同一天换年吗？ |
+| [五行缺水就要补水吗](https://x-taoism.com/tools/fiveelements?utm_source=github) | 计数有没有包含藏干？ |
+| [宜静就不能换岗吗](https://x-taoism.com/tools/careerchange?utm_source=github) | 暂时等一等和整年禁令差在哪？ |
+
+## 两种换年口径
 
 2027 年 2 月 5 日出生，为什么排盘显示丁未年，生肖却属马？[香港天文台年历](https://www.hko.gov.hk/tc/gts/time/calendar/pdf/files/2027.pdf)里，2 月 4 日立春，2 月 6 日才是正月初一。这里分别按立春换年柱、按春节换生肖。两个答案可以同时成立。
 

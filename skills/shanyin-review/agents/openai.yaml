@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review a Chinese reading"
+  short_description: "Check what an AI reading actually supports"
+  default_prompt: "Use $shanyin-review to check a pasted reading against its evidence."
