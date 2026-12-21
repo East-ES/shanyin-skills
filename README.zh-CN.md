@@ -1,6 +1,6 @@
 # 山隐观 · AI 解读复核与七个离线民俗工具
 
-[English](README.md) · [网页版工具](https://x-taoism.com/) · [分项下载](https://github.com/East-ES/shanyin-skills/releases/latest)
+[English](README.md) · [网页版工具](https://x-taoism.com/tools?utm_source=github) · [分项下载](https://github.com/East-ES/shanyin-skills/releases/latest)
 
 ## AI 说「他没删好友，三个月内一定会复合」，哪一步缺了依据？
 

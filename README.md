@@ -2,13 +2,13 @@
 
 Seven standalone calculator skills for the Chinese calendar, BaZi and I Ching. Each includes a small Node.js command that returns JSON. No account, API key or network connection is required to run the calculations.
 
-[中文说明](README.zh-CN.md) · [Try BaZi in your browser](https://x-taoism.com/en/tools/bazi) · [Download individual skills](https://github.com/East-ES/shanyin-skills/releases/latest)
+[中文说明](README.zh-CN.md) · [Try BaZi in your browser](https://x-taoism.com/en/tools/bazi?utm_source=github) · [Download individual skills](https://github.com/East-ES/shanyin-skills/releases/latest)
 
 ## Check an AI reading against its evidence
 
 A reading says that someone will return in three months because they kept your number. Keeping a contact is observable. Neither intent nor a deadline follows from that observation. Try describing a different outcome that fits the same facts.
 
-[**Review an AI reading in Chinese**](https://x-taoism.com/tools/review?utm_source=github) · [Try a calendar case](https://x-taoism.com/tools/zodiacboundary?utm_source=github) · [Subscribe to public cases](https://x-taoism.com/review.xml)
+[**Check an AI reading**](https://x-taoism.com/en/tools/review?utm_source=github) · [Try a calendar case](https://x-taoism.com/tools/zodiacboundary?utm_source=github) · [Subscribe to public cases](https://x-taoism.com/review.xml)
 
 We operate the linked site. Its optional deep mode sends a processed excerpt and chart to Alibaba Cloud for analysis. Remove personal details first. Further paid consultations are optional.
 
